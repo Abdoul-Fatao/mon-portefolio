@@ -1,0 +1,178 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Blog</title>
+   
+    <link rel="stylesheet" href="style.css">
+    
+</head>
+<body>
+    <!-- Section Accueil -->
+    <header class="header">
+        <div class="container">
+            <div class="head"><strong>Abdoul Fatao</strong></div>
+               <nav class="menu">
+                    <ul class="lien">
+                        <li><a href="#accueil">Accueil</a></li>
+                        <li><a href="#competences">Compétences</a></li>
+                        <li><a href="#projets">Projets</a></li>
+                        <li><a href="#contact">Contact</a></li>
+                    </ul>
+                    <button class="theme-toggle" onclick="toggleTheme()"><i class="bi bi-moon-fill"></i></button>
+               </nav> 
+       
+        </div>
+        
+    </header>
+    <section id="accueil" class="home">
+        <div class="home1">
+            <div class="first ">
+                <h2 class="hello fade-in">Bonjour/Bonsoir et bienvenu,<strong> je suis <span class="highlight">GUINGANI Abdoul Fatao</span></strong> </h2>
+                <p class="prof fade-in-delay"><strong>Futur Expert En Developpeur web </strong></p>
+                <p class="description fade-in-delay-2">Je suis passionné par le developpement web et tous autre chose en rapport avec la technologie. J'aime participer à la creation de nouveau projet afin d'apporter des solution 
+                    innovant et apprendre encore plus.
+
+                </p>
+                <div class="bouton fade-in-delay-3">
+                     <a href="#projets" class="btn btn-primary">Voir mes projets</a>
+                </div>
+                
+            </div>
+        </div>
+           
+        
+    </section>
+
+    <!-- Section Compétences -->
+    <section id="competences" class="skills">
+      <div class="containers">
+        <h2>Compétences</h2>
+        <p><strong>Les Compétences me permettant de concrétisé les idées, <br> en solution digitale concrète seront lister ci-dessous.</strong></p>
+        <div class="skills-grid">
+            <div class="one">
+                <h3>Développement Web</h3>
+                <div class="skill-level">
+                    <img src="image/img2.webp" >
+                </div>
+                <p><em><strong>Afin de développé des site web j'utilise le HTLM, CSS et le langage de programmation  Javascript </strong></em></p>
+                <div class="skill-level1">
+            ,       <div class="skill-bar" ></div>
+                </div>
+            </div>
+            <div class="two">
+                <h3>Programmation</h3>
+                <div class="skill-level">
+                    <img src="image/img1.png" >
+                </div>
+                <p><em><strong> Métrise des langages de programmation comme python, Java , php et le langage C </strong></em> </p>
+                <div class="skill-level1">
+                    <div class="skill-bar" ></div>
+                </div>
+            </div>
+            <div class="two">
+                <h3>autre compétence</h3>
+                <div class="skill-level">
+                    <img src="image/OIP (3).webp" >
+                </div>
+                <p><em><strong>Installation des systèmes d'exploitation Windows/Linux(ubuntu) </strong></em> </p>
+                <div class="skill-level1">
+                    <div class="skill-bar"></div>
+                </div>
+            </div>
+            
+        </div>
+      </div>
+    </section>
+
+    <!--section pour la partie projet!-->
+    <section id="projets" class="projets">
+        <div class="container1">
+            <h2>Mes Projets</h2>
+            <div class="projet-grid">
+                <div class="projet-one">
+                    <h3>Création de site web</h3>
+                    <div class="image">
+                        <img src="image/img3.png" >
+                    </div>
+                    <p><em><strong>Lors d'un projet scolaire il nous a été démandé de réaliser un site web pour un departement donné d'une université afin de présenter les filières que comporte ce departement . </strong></em></p>
+                    <div class="lang">
+                        <div class="un">HTML</div>
+                        <div class="un">CSS</div>
+                        <div class="un">JAVASCRIPT</div>
+                    </div>
+
+                </div>
+                <div class="projet-two">
+                    <h3>Création d'une application web</h3>
+                    <div class="image">
+                        <img src="image/img4.png" >
+                    </div>
+                    <p><em><strong>Pour un travail d'equipe nous avons Développé une application web permettant la gestion des ventes d'une association UTS'store</strong></em></p>
+                    <div class="lang">
+                        <div class="un">HTML</div>
+                        <div class="un">CSS</div>
+                        <div class="un">PYTHON</div>
+                    </div>
+                </div>
+                 <div class="projet-two">
+                    <h3>Création d'une application </h3>
+                    <div class="image">
+                        <img src="image/th (2).webp" >
+                    </div>
+                    <p><em><strong>Nous avons réaliser une application de gestion de stock de magasin permettant au gestionnaire du magasin, de gérer les produits, leurs quantités et les ventes</strong></em></p>
+                    <div class="lang">
+                        <div class="un">JAVA</div>
+                       
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!--section contact-->
+    <section id="contact" class="contact">
+        <div class="firsts">
+            <div class="sect">
+                <p><em><strong>Vous avez un projet,<br> une question ou <br> un besoin particulier ?<br> Contactez‑moi <br>et je vous répondrai rapidement.</strong></em></p>
+                <div class="contact-item">
+                    <span class="contact-icon"><i class="bi bi-github"></i></span>
+                    <a href="https://github.com/Abdoul-Fatao" target="_blank"><img src="image/OIP (2).webp" > GitHub</a>
+                </div>
+
+            </div>
+            <div class="form">
+                <form action="" class="formulaire">
+                    <label for="name">Nom complet</label>
+                    <input type="text" id="name" placeholder="ex: GUINGANI A Fatao" required>
+                    <label for="name">Adresse mail</label>
+                    <input type="text" id="email" placeholder="ex: exemple@gmail.com" required>
+                    <label for="name">Objet</label>
+                    <input type="text" id="objet" placeholder="sujet" required>
+                    <label for="name">Votre message</label>
+                    <input type="text" id="message" placeholder="votre message..." required>
+                    <button type="submit" class="btn">Envoyer le message</button>
+                </form>
+            </div>
+        </div>
+        
+       
+        
+
+    </section>
+   
+    
+    <footer>
+        <div class="copy">
+            <p><strong>Copyright©2025Guinganiabdoulfatao</strong></p>
+        </div>
+    </footer>
+    <script src="https://cdn.jsdelivr.net/npm/@emailjs/browser@3/dist/email.min.js"></script>
+
+    <script src="script.js">
+    </script>
+
+
+</body> 
+</html>
